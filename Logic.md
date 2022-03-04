@@ -5,6 +5,7 @@ This is a folder of functions that deal with booleans.
 # Isbool(P)
 `I_{sbool}\left(P\right)=\left\{P=0:1,P=1:1,0\right\}`
 Outputs whether the input numeral is a boolean.
+
 Inputs: Numeral(?)
 Outputs: Boolean
 
