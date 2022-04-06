@@ -19,7 +19,7 @@ Set theory functions deal with sets, and basic things such as equality and numer
 14. Elementnum()
 15. Element()
 16. GenerateCheckerboard()
-17. Repeat
+17. Repeat()
 
 # eqnumeral(n,m)
 Returns true if n and m are equal.
@@ -44,3 +44,14 @@ Returns i times the number form of n.
 
 # Set(N)
 Returns a set with N in it.
+
+# Pairnum(n,m)
+Returns a set with n and m in it.
+
+# Pair(N,M)
+Returns a set with N and M in it.
+
+# Sub(α,B)
+Uses a substring slicer to slice a set.
+
+# Generate...()
