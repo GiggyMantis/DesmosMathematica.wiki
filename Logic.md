@@ -4,13 +4,13 @@ Logic functions are functions that deal with booleans.
 
 # List:
 
-Isbool()
-eqlogic()
-Not()
-And()
-Or()
-Xor()
-Implies()
+1. Isbool()
+2. eqlogic()
+3. Not()
+4. And()
+5. Or()
+6. Xor()
+7. Implies()
 
 # Isbool(P)
 Takes in a number, and outputs true if it is 1 or 0 and false if it is not.
