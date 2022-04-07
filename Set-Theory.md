@@ -54,4 +54,20 @@ Returns a set with N and M in it.
 # Sub(α,B)
 Uses a substring slicer to slice a set.
 
-# Generate...()
+# Generate(n,m,o)
+Generates a substring slicer. The first numeral is the length, the second is the first point, and the third numeral is the ending point.
+
+# GenerateLength(n,m,o)
+Same as above but the third numeral is the length of the sliced portion.
+
+# Elementnum(n,α)
+Finds what index n is of α.
+
+# Element(N,α)
+Finds what index N is of α.
+
+# GenerateCheckerboard(n,P)
+Generates an on-off repeating pattern substring slicer. The numeral is the length and the boolean is whether the first number is 1 or 0.
+
+# Repeat(α,n)
+Returns α repeated n times.
